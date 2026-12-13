@@ -348,6 +348,12 @@
       "promptVersion": 1,
       "model": "deepseek-chat",
       "summary": "Meta AI 的 DINOv3 视觉基础模型族共 12 个 checkpoint，含 10 个网页版与 2 个卫星版，仅 ViT-7B 从零训练，其余由冻结的 ViT-7B 蒸馏。报告逐项列出各模型的参数量、架构超参、训练配置与评测结果，并区分论文与 HuggingFace 两套参数量口径。"
+    },
+    "posts/JavaEE/测试1教程.md": {
+      "contentHash": "185bea48cd93565564770b224b589226c7007af8c7c4efbe3588e5de212c8ac8",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章是《JavaEE编程技术技能测试》库存管理系统教程，基于JDK 21、Spring Boot、MyBatis和SQLite，分8步指导修改pom.xml、配置数据源、编写建表与初始化脚本、实体类、Mapper、服务层、控制层及测试代码，并给出启动验收和交卷清理要求。"
     }
   }
 }
