@@ -1,7 +1,23 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-08T17:04:46.212Z",
+  "generatedAt": "2026-12-13T03:11:03.047Z",
   "posts": [
+    {
+      "id": "posts/JavaEE/测试1教程.md",
+      "title": "测试1教程",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E6%B5%8B%E8%AF%951%E6%95%99%E7%A8%8B.html",
+      "date": "2026-12-13",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章是《JavaEE编程技术技能测试》库存管理系统教程，基于JDK 21、Spring Boot、MyBatis和SQLite，分8步指导修改pom.xml、配置数据源、编写建表与初始化脚本、实体类、Mapper、服务层、控制层及测试代码，并给出启动验收和交卷清理要求。",
+      "summaryStatus": "cached",
+      "preview": "《JavaEE编程技术技能测试》库存管理系统 项目脚手架已就绪，核心工作共 8 步。所有路径相对 inventory/。 技术栈：JDK 21 + Maven 3.9 + Spring Boot 3.5.9 + MyBatis + SQLite。 修改 pom.xml 配置 application.yaml 数据库初始化脚本 实体类 Mapper 服务层 控制层 测试代码 启动与验收 交卷前清理 打开 inventory/pom.xml，改两处。 ① 项目描述改成你的姓名+学号 ② 在 <dependencies> 里加入 SQLite 依赖 覆盖 inventory/src/main/res",
+      "previewTruncated": true,
+      "featured": false
+    },
     {
       "id": "posts/深度学习/dino/DINOv3_创新点报告.md",
       "title": "DINOv3 创新点报告",
