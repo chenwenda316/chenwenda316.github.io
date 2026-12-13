@@ -23,6 +23,11 @@ export default navbar([
         link: "Python/README.md"
       },
       {
+        text: "JavaEE",
+        icon: "logos:java",
+        link: "JavaEE/README.md"
+      },
+      {
         text: "算法",
         icon: "code",
         link: "algorithm/README.md"
