@@ -1,7 +1,167 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T03:11:03.047Z",
+  "generatedAt": "2026-12-14T19:06:02.802Z",
   "posts": [
+    {
+      "id": "posts/JavaEE/知识点教程/01-SpringBoot快速入门.md",
+      "title": "Spring Boot 快速入门",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/01-SpringBoot%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍Spring Boot快速入门，说明其自动配置、起步依赖和内嵌服务器等特点，并演示用Spring Initializr创建项目、编写REST接口、修改端口及运行测试，还列出端口占用、JDK版本和404等常见问题。",
+      "summaryStatus": "cached",
+      "preview": "理解 Spring Boot 与传统 Spring 项目的区别； 会用 Spring Initializr 生成项目； 掌握 @SpringBootApplication、@RestController、@GetMapping、@RequestParam； 会修改 application.yaml 配置端口； 能用浏览器或 curl 测试 REST 接口。 Spring Boot 是 Spring 的“脚手架”，核心特点是： 自动配置：根据 classpath 中的依赖自动配置 Spring 组件； 起步依赖（starter）：一个依赖带进一整套相关 jar； 内嵌服务器：内置 Tomcat/",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/02-Servlet-JDBC-TomcatEmbed.md",
+      "title": "Servlet + JDBC + TomcatEmbed Web 开发",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/02-Servlet-JDBC-TomcatEmbed.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍不用框架的 Java Web 开发，涵盖 Servlet 生命周期、TomcatEmbed 启动、JDBC 连接 SQLite 及 DAO 分层，并以图书管理应用演示增删改查、借还书和 HTML 模板渲染，最后指出重复代码多、耦合度高等痛点。",
+      "summaryStatus": "cached",
+      "preview": "理解 B/S 应用的请求/响应流程； 掌握 Servlet 的生命周期与 doGet / doPost； 会用 JDBC 连接 SQLite 并完成 CRUD； 会用内嵌 Tomcat（TomcatEmbed）启动 Web 应用； 理解 DAO 分层和 HTML 模板渲染； 通过“不用框架”的实现，体会框架解决了什么问题。 一个最小的 Java Web 应用包含： Servlet：接收 HTTP 请求、调用业务代码、输出 HTML； DAO：把 SQL 封装成方法，隔离数据库细节； JDBC：Java 访问数据库的标准 API； Tomcat：Servlet 容器，负责解析 HTTP、管理 S",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/03-反射注解与Javassist.md",
+      "title": "反射、注解与 Javassist",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/03-%E5%8F%8D%E5%B0%84%E6%B3%A8%E8%A7%A3%E4%B8%8EJavassist.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍 Java 反射、自定义注解与 Javassist 的基本用法，说明如何通过反射读取运行期注解并调用方法，并用 WatchService 监听 class 文件自动执行带注解的方法；同时演示用 Javassist 动态添加方法，以及这些技术与 Spring、MyBatis 等框架的关系。",
+      "summaryStatus": "cached",
+      "preview": "理解 Java 反射：在运行期获取类、属性、方法、构造器并调用； 会自定义注解，并用反射读取注解； 会用 Javassist 在运行期修改字节码、动态添加方法； 理解 Spring、MyBatis 等框架“注解 + 反射”的底层原理。 正常情况下，代码在编译期就确定了要调用哪个类、哪个方法： 但在框架中，类名、方法名往往来自配置或注解，编译期并不知道，例如： Spring 读取 @Component 后，根据类名创建对象； MyBatis 根据 Mapper 接口和 XML 生成代理对象； JUnit 扫描 @Test 方法并自动调用。 反射（Reflection）让程序在运行期检查并操作类，",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/04-SpringIoC-XML配置与Bean作用域.md",
+      "title": "Spring IoC：XML 配置与 Bean 作用域",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/04-SpringIoC-XML%E9%85%8D%E7%BD%AE%E4%B8%8EBean%E4%BD%9C%E7%94%A8%E5%9F%9F.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章讲解Spring IoC与依赖注入，介绍ApplicationContext及XML中Bean定义、setter和构造器注入、Bean引用，并通过示例验证singleton与prototype作用域下getBean返回对象是否相同。",
+      "summaryStatus": "cached",
+      "preview": "理解 IoC（控制反转）和 DI（依赖注入）； 掌握 ApplicationContext 与 ClassPathXmlApplicationContext； 会用 XML 定义 Bean、注入属性、注入构造参数、注入其他 Bean； 理解 singleton 与 prototype 作用域； 会验证单例：多次 getBean() 得到同一个对象。 对象由调用方 new 出来，依赖关系写死在代码里。一旦实现类变化，所有调用处都要改。 把“创建对象、组装依赖”的控制权交给 Spring 容器： IoC：对象创建权反转给容器； DI：容器把依赖对象“注入”到目标对象中。 这样类之间只依赖接口，具体",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/05-SpringIoC-注解配置.md",
+      "title": "Spring IoC：注解配置",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/05-SpringIoC-%E6%B3%A8%E8%A7%A3%E9%85%8D%E7%BD%AE.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍Spring IoC注解配置，说明组件扫描及@Component、@Repository、@Service、@Controller的作用，讲解@Autowired的字段、setter和构造器注入，并对比XML与注解配置，指出默认包无法扫描及多Bean歧义的解决办法。",
+      "summaryStatus": "cached",
+      "preview": "理解组件扫描（component scan）的作用； 掌握 @Component、@Repository、@Service、@Controller； 掌握 @Autowired 的字段注入、setter 注入、构造器注入； 会用 <context:component-scan> 扫描指定包； 能对比 XML 配置与注解配置的差异。 XML 方式每个 Bean 都要写一行 <bean>，依赖关系用 <property ref> 维护。类多了以后： XML 越来越长； 改类名/包名容易漏改； 依赖关系不直观。 注解方式把“我是 Bean”“我需要这个依赖”直接写在类上： Spring 启动时扫描指",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/06-SpringIoC-JavaConfig.md",
+      "title": "Spring IoC：JavaConfig",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/06-SpringIoC-JavaConfig.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍Spring IoC的JavaConfig配置方式，说明其与XML配置的等价关系，讲解@Configuration、@Bean、AnnotationConfigApplicationContext的用法，以及方法参数、构造器和setter注入，并给出同类型多Bean歧义的@Qualifier、@Primary解决方法。",
+      "summaryStatus": "cached",
+      "preview": "理解 JavaConfig 与 XML 配置的等价关系； 掌握 @Configuration、@Bean； 会用 AnnotationConfigApplicationContext 启动容器； 掌握方法参数注入、构造器注入、setter 注入； 能处理同类型多个 Bean 的歧义。 JavaConfig 用 Java 类代替 XML 描述 Bean： 等价于： 优点： 类型安全，编译期能发现错误； 可以用 IDE 重构、跳转； 可以用 Java 代码表达复杂逻辑； 不需要额外的 XML 解析。 AnnotationConfigApplicationContext 读取配置类，注册其中所有 @",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/07-SpringAOP.md",
+      "title": "Spring AOP",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/07-SpringAOP.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍Spring AOP的核心概念与用法，说明如何用切面、切入点和五种通知将日志、校验等横切逻辑从业务代码中抽离，并给出注解与XML两种配置示例，同时对比JDK动态代理与CGLIB及内部调用不生效等问题。",
+      "summaryStatus": "cached",
+      "preview": "理解 AOP 的核心概念：切面、连接点、切入点、通知、目标对象、代理、织入； 掌握五种通知：@Before、@After、@AfterReturning、@AfterThrowing、@Around； 会写 AspectJ 切入点表达式； 掌握基于注解和基于 XML 的两种 AOP 配置； 理解 JDK 动态代理与 CGLIB 的区别。 日志、权限校验、事务、性能统计等代码会散落在很多业务方法中： 每个方法都重复这些代码，业务逻辑被淹没。AOP 把这类横切关注点抽出来， 在方法执行前后自动“织入”，业务代码只保留核心逻辑。 执行顺序（正常情况下）： 最常见的是 execution： 示例： 通",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/08-SpringMVC.md",
+      "title": "Spring MVC",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/08-SpringMVC.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍 Spring MVC 的请求处理流程与 XML 配置，讲解 @Controller、@RequestMapping、@PathVariable、@ModelAttribute 等注解用法，并通过 JSP + JSTL 实现图书管理 CRUD 项目，同时列出 404、乱码、405 等常见问题及排查方法。",
+      "summaryStatus": "cached",
+      "preview": "理解 MVC 模式与 DispatcherServlet 的请求处理流程； 掌握 Spring MVC 的 XML 配置； 掌握 @Controller、@RequestMapping、@GetMapping、@PostMapping； 掌握 @PathVariable、@ModelAttribute、Model； 会用 JSP + JSTL 做视图； 完成一个图书管理的 CRUD 项目。 Spring MVC 在 Servlet 之上做了封装：用 DispatcherServlet 统一接收请求， 用注解把 URL 映射到方法，用视图解析器把逻辑视图名解析成 JSP。 核心组件： <load",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/09-MyBatis.md",
+      "title": "MyBatis",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/09-MyBatis.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍MyBatis半自动ORM框架的基本用法，包括核心对象关系、mybatis-config.xml配置、Mapper接口与XML绑定、增删改查、参数与结果映射、动态SQL及事务控制，并给出SQLite示例和常见问题排查。",
+      "summaryStatus": "cached",
+      "preview": "理解 MyBatis 在持久层中的位置； 掌握 SqlSessionFactory、SqlSession、Mapper 的关系； 会配置 mybatis-config.xml； 会写 Mapper 接口与 Mapper XML； 掌握增删改查、参数绑定、结果映射； 了解动态 SQL 与事务控制。 MyBatis 是一个半自动 ORM 框架： 你写 SQL，MyBatis 负责执行、参数绑定、结果映射； 相比 JDBC，省去大量 Connection、PreparedStatement、ResultSet 样板代码； 相比 Hibernate 等全自动 ORM，SQL 可控，适合复杂查询。 核心",
+      "previewTruncated": true,
+      "featured": false
+    },
+    {
+      "id": "posts/JavaEE/知识点教程/10-SpringSecurity权限管理.md",
+      "title": "Spring Security 权限管理",
+      "url": "https://blog.for-each.cn/posts/JavaEE/%E7%9F%A5%E8%AF%86%E7%82%B9%E6%95%99%E7%A8%8B/10-SpringSecurity%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86.html",
+      "date": "2026-12-15",
+      "author": "for-each",
+      "categories": [
+        "JavaEE"
+      ],
+      "tags": [],
+      "summary": "文章介绍 Spring Security 权限管理，讲解认证与授权区别、过滤器链、RBAC 表设计，以及通过 UserDetailsService 加载用户、SecurityFilterChain 配置 URL 规则和 @PreAuthorize 实现方法级权限，最终实现管理员可增删改、普通用户只读的权限模型。",
+      "summaryStatus": "cached",
+      "preview": "理解认证（Authentication）与授权（Authorization）的区别； 理解 Spring Security 的过滤器链与 SecurityFilterChain； 掌握表单登录、注销、URL 权限规则； 掌握 UserDetailsService 从数据库加载用户； 掌握 RBAC 表设计与 @PreAuthorize 方法级权限； 能实现“管理员可增删改，普通用户只读”的权限模型。 Spring Security 用一条过滤器链拦截所有请求： RBAC（Role-Based Access Control，基于角色的访问控制）： 表结构： 初始化数据： {noop} 是 Spr",
+      "previewTruncated": true,
+      "featured": false
+    },
     {
       "id": "posts/JavaEE/测试1教程.md",
       "title": "测试1教程",
