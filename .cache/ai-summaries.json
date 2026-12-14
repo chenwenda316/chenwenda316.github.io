@@ -354,6 +354,66 @@
       "promptVersion": 1,
       "model": "deepseek-chat",
       "summary": "文章是《JavaEE编程技术技能测试》库存管理系统教程，基于JDK 21、Spring Boot、MyBatis和SQLite，分8步指导修改pom.xml、配置数据源、编写建表与初始化脚本、实体类、Mapper、服务层、控制层及测试代码，并给出启动验收和交卷清理要求。"
+    },
+    "posts/JavaEE/知识点教程/01-SpringBoot快速入门.md": {
+      "contentHash": "ca532078e1fabe857fb451ff905e3e3c65207c9c59b1b5ad664506d95bf6e2cf",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍Spring Boot快速入门，说明其自动配置、起步依赖和内嵌服务器等特点，并演示用Spring Initializr创建项目、编写REST接口、修改端口及运行测试，还列出端口占用、JDK版本和404等常见问题。"
+    },
+    "posts/JavaEE/知识点教程/02-Servlet-JDBC-TomcatEmbed.md": {
+      "contentHash": "509eaca6aec493171caa3b0da26989521844ffcc0668f8e643763e47ed0b76ad",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍不用框架的 Java Web 开发，涵盖 Servlet 生命周期、TomcatEmbed 启动、JDBC 连接 SQLite 及 DAO 分层，并以图书管理应用演示增删改查、借还书和 HTML 模板渲染，最后指出重复代码多、耦合度高等痛点。"
+    },
+    "posts/JavaEE/知识点教程/03-反射注解与Javassist.md": {
+      "contentHash": "0c8b1055f49bf0161c0b63fc649348951373c276529bafa5199a713ec2bfeb7b",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍 Java 反射、自定义注解与 Javassist 的基本用法，说明如何通过反射读取运行期注解并调用方法，并用 WatchService 监听 class 文件自动执行带注解的方法；同时演示用 Javassist 动态添加方法，以及这些技术与 Spring、MyBatis 等框架的关系。"
+    },
+    "posts/JavaEE/知识点教程/04-SpringIoC-XML配置与Bean作用域.md": {
+      "contentHash": "5008dd72d00ca3342a52c11f7fae1fe9a45ac2c85ace00dded7386a32b7a10f9",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章讲解Spring IoC与依赖注入，介绍ApplicationContext及XML中Bean定义、setter和构造器注入、Bean引用，并通过示例验证singleton与prototype作用域下getBean返回对象是否相同。"
+    },
+    "posts/JavaEE/知识点教程/05-SpringIoC-注解配置.md": {
+      "contentHash": "0fea88ca7ecb73ce09a20718d9c6558880b0efc5b6eaad165b0d5ddae3c3363e",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍Spring IoC注解配置，说明组件扫描及@Component、@Repository、@Service、@Controller的作用，讲解@Autowired的字段、setter和构造器注入，并对比XML与注解配置，指出默认包无法扫描及多Bean歧义的解决办法。"
+    },
+    "posts/JavaEE/知识点教程/06-SpringIoC-JavaConfig.md": {
+      "contentHash": "2aee3c280f01e11e39a88752c8e911fbeef296934b50ad29b2eef0472d1fd73b",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍Spring IoC的JavaConfig配置方式，说明其与XML配置的等价关系，讲解@Configuration、@Bean、AnnotationConfigApplicationContext的用法，以及方法参数、构造器和setter注入，并给出同类型多Bean歧义的@Qualifier、@Primary解决方法。"
+    },
+    "posts/JavaEE/知识点教程/07-SpringAOP.md": {
+      "contentHash": "18bda8341b88a10ae3053c054693123201f360842034cd77102c15a8b8df56df",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍Spring AOP的核心概念与用法，说明如何用切面、切入点和五种通知将日志、校验等横切逻辑从业务代码中抽离，并给出注解与XML两种配置示例，同时对比JDK动态代理与CGLIB及内部调用不生效等问题。"
+    },
+    "posts/JavaEE/知识点教程/08-SpringMVC.md": {
+      "contentHash": "b69340a372cf1072e4d08558ab58827d1c9021d0f8896a7e7b3fc577ebd2ba3d",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍 Spring MVC 的请求处理流程与 XML 配置，讲解 @Controller、@RequestMapping、@PathVariable、@ModelAttribute 等注解用法，并通过 JSP + JSTL 实现图书管理 CRUD 项目，同时列出 404、乱码、405 等常见问题及排查方法。"
+    },
+    "posts/JavaEE/知识点教程/09-MyBatis.md": {
+      "contentHash": "bef0a2797607ec0cf3434c01b42ac5053e91544b8ccd84e63c89bcd998fb6ebe",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍MyBatis半自动ORM框架的基本用法，包括核心对象关系、mybatis-config.xml配置、Mapper接口与XML绑定、增删改查、参数与结果映射、动态SQL及事务控制，并给出SQLite示例和常见问题排查。"
+    },
+    "posts/JavaEE/知识点教程/10-SpringSecurity权限管理.md": {
+      "contentHash": "79995a0ae6df81058f11aba094bfc425229e2c61c49c582b7a31ae0ae01f29fb",
+      "promptVersion": 1,
+      "model": "deepseek-chat",
+      "summary": "文章介绍 Spring Security 权限管理，讲解认证与授权区别、过滤器链、RBAC 表设计，以及通过 UserDetailsService 加载用户、SecurityFilterChain 配置 URL 规则和 @PreAuthorize 实现方法级权限，最终实现管理员可增删改、普通用户只读的权限模型。"
     }
   }
 }
